@@ -9,7 +9,7 @@ This project demonstrates how to integrate **Gemini 2.5 Flash** model into a web
 - **Modern chat UI** with message bubbles
 - **Frontend**: HTML, CSS, JavaScript
 - **Backend**: Node.js + Express
-- API integration with **@google/generative-ai**
+- API integration with **@google/genai**
 - Environment variable support with **dotenv**
 
 ## ⚙️ Installation
